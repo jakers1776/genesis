@@ -28,7 +28,9 @@ Users can create, open, edit, and save plain text files (`.txt`) in **On My iPho
 ## Project Structure
 
 ├── FilesTextEditorApp.swift # App entry point (DocumentGroup)
+
 ├── TextFileDocument.swift # FileDocument implementation
+
 ├── DocumentEditorView.swift # Text editor UI
 
 
